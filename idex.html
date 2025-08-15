@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Food Moderno</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav">
+            <a href="#inicio" class="logo nav-link">FastFood</a>
+            <ul class="nav-menu">
+                <li class="nav-menu-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li class="nav-menu-item"><a href="#menu" class="nav-link">Menú</a></li>
+                <li class="nav-menu-item"><a href="#pago" class="nav-link">Forma de Pago</a></li>
+                <li class="nav-menu-item"><a href="#ubicacion" class="nav-link">Ubicación</a></li>
+                <li class="nav-menu-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SECCIÓN INICIO -->
+        <section id="inicio" class="section">
+            <div class="hero">
+                <div class="hero-text">
+                    <h1>Las Mejores Hamburguesas de la Ciudad</h1>
+                    <p>Hechas con ingredientes frescos y el mejor sabor.</p>
+                    <a href="#menu" class="btn">Ver Menú</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN MENÚ -->
+        <section id="menu" class="section">
+            <div class="container">
+                <h2>Nuestro Menú</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="https://via.placeholder.com/300" alt="Hamburguesa Clásica">
+                        <h3>Hamburguesa Clásica</h3>
+                        <p>Carne de res, lechuga, tomate, queso y nuestra salsa especial.</p>
+                        <span class="price">$8.99</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://via.placeholder.com/300" alt="Papas Fritas">
+                        <h3>Papas Fritas</h3>
+                        <p>Crujientes por fuera, suaves por dentro. El acompañante perfecto.</p>
+                        <span class="price">$3.49</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://via.placeholder.com/300" alt="Hot Dog">
+                        <h3>Hot Dog Especial</h3>
+                        <p>Salchicha premium, pan artesanal y toppings a tu elección.</p>
+                        <span class="price">$6.99</span>
+                    </div>
+                     <div class="menu-item">
+                        <img src="https://via.placeholder.com/300" alt="Bebida Refrescante">
+                        <h3>Bebida Refrescante</h3>
+                        <p>La bebida perfecta para acompañar tu comida.</p>
+                        <span class="price">$2.50</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN FORMA DE PAGO -->
+        <section id="pago" class="section">
+            <div class="container">
+                <h2>Formas de Pago</h2>
+                <p>Aceptamos múltiples métodos para tu comodidad.</p>
+                <div class="payment-icons">
+                    <span>💳 Tarjeta de Crédito/Débito</span>
+                    <span>💵 Efectivo</span>
+                    <span>📱 Pago Móvil</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN UBICACIÓN -->
+        <section id="ubicacion" class="section">
+            <div class="container">
+                <h2>Encuéntranos</h2>
+                <div class="location-content">
+                    <div class="address">
+                        <p><strong>Dirección:</strong> Calle Falsa 123, Ciudad Principal</p>
+                        <p><strong>Horario:</strong> Lunes a Domingo de 11:00 a 23:00</p>
+                    </div>
+                    <div class="map">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.974415833215!2d-74.072092!3d4.60971!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f99a0f9baf0c3%3A0x8c6a7c0d84a3a3b2!2sPlaza%20de%20Bol%C3%ADvar!5e0!3m2!1ses!2sco!4v1678886543210!5m2!1ses!2sco" 
+                            width="600" 
+                            height="450" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO -->
+        <section id="contacto" class="section">
+            <div class="container">
+                <h2>Contacto</h2>
+                <p>¿Tienes alguna pregunta? ¡Escríbenos!</p>
+                <form class="contact-form" id="contact-form">
+                    <input type="text" name="name" placeholder="Tu Nombre" required>
+                    <input type="email" name="email" placeholder="Tu Correo Electrónico" required>
+                    <textarea name="message" rows="5" placeholder="Tu Mensaje" required></textarea>
+                    <button type="submit" class="btn">Enviar Mensaje</button>
+                </form>
+                 <div id="form-message"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 FastFood Moderno. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

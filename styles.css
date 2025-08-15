@@ -1,0 +1,284 @@
+/* Estilos Generales */
+:root {
+    --primary-color: #FF6B6B;
+    --secondary-color: #4ECDC4;
+    --dark-color: #2c3e50;
+    --light-color: #f4f4f4;
+    --font-family: 'Roboto', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    background: #fff;
+    color: var(--dark-color);
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: var(--dark-color);
+}
+
+.btn {
+    display: inline-block;
+    background: var(--primary-color);
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: #e65353;
+}
+
+/* Header y Navegación */
+.header {
+    background: rgba(44, 62, 80, 0.9);
+    color: #fff;
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    transition: background 0.3s ease;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: var(--primary-color);
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+}
+
+.nav-menu-item {
+    margin-left: 20px;
+}
+
+.nav-link {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--primary-color);
+}
+
+/* Sección Inicio (Hero) */
+#inicio {
+    padding: 0;
+}
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://via.placeholder.com/1920x1080') no-repeat center center/cover;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+/* Sección Menú */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.menu-item {
+    background: var(--light-color);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-10px);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu-item h3 {
+    margin: 15px 0;
+    color: var(--primary-color);
+}
+
+.menu-item p {
+    padding: 0 15px;
+    font-size: 0.9rem;
+}
+
+.menu-item .price {
+    display: block;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: var(--dark-color);
+    margin: 15px 0;
+}
+
+/* Sección Forma de Pago */
+#pago {
+    background: var(--light-color);
+    text-align: center;
+}
+
+.payment-icons {
+    margin-top: 20px;
+    font-size: 1.5rem;
+}
+
+.payment-icons span {
+    margin: 0 20px;
+}
+
+/* Sección Ubicación */
+.location-content {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.address {
+    flex: 1;
+}
+.address p {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.map {
+    flex: 2;
+}
+
+.map iframe {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Sección Contacto */
+#contacto {
+    background: var(--dark-color);
+    color: #fff;
+}
+
+#contacto h2 {
+    color: #fff;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    font-family: var(--font-family);
+}
+
+.contact-form button {
+    width: 100%;
+    cursor: pointer;
+}
+
+#form-message {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Footer */
+.footer {
+    background: var(--dark-color);
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Diseño Responsivo */
+@media(max-width: 768px) {
+    .nav {
+        flex-direction: column;
+    }
+
+    .nav-menu {
+        margin-top: 10px;
+    }
+
+    .nav-menu-item {
+        margin: 0 10px;
+    }
+
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-text p {
+        font-size: 1.2rem;
+    }
+
+    .location-content {
+        flex-direction: column;
+    }
+}
